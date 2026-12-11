@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESO-RAG | SOC Copilot</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1420;color:#e8eef7;font:16px system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:32px 20px}h1{margin-bottom:4px}p{color:#aebccc}button{background:#38bdf8;color:#081420;border:0;padding:12px 18px;border-radius:8px;font:inherit;font-weight:700;cursor:pointer}button:disabled{opacity:.5}section,details{background:#172233;border:1px solid #304155;border-radius:10px;padding:18px;margin-top:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,monospace}a{color:#7dd3fc}summary{cursor:pointer}#status{min-height:24px}
+</style></head><body><main>
+<h1>ESO-RAG · SOC Copilot</h1><p>Analyze the latest configured Wazuh alert. Recommendations require analyst review.</p>
+<button id="analyze">Analyze latest alert</button> <a href="/docs">API documentation</a>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="results" hidden>
+<section><h2>Extracted event</h2><pre id="event"></pre></section>
+<section><h2>Mitigation guidance</h2><pre id="guide"></pre></section>
+<details><summary>Retrieved knowledge</summary><pre id="context"></pre></details>
+<details><summary>Raw alert</summary><pre id="raw"></pre></details>
+</div></main><script>
+const el = id => document.getElementById(id);
+el("analyze").addEventListener("click", async () => {
+  el("analyze").disabled = true;
+  el("results").hidden = true;
+  el("status").textContent = "Analyzing alert...";
+  try {
+    const response = await fetch("/analyze-latest-alert", {cache:"no-store"});
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.detail || `HTTP ${response.status}`);
+    el("event").textContent = data.extracted_event;
+    el("guide").textContent = data.mitigation_guide;
+    el("context").textContent = JSON.stringify(data.retrieved_context, null, 2);
+    el("raw").textContent = JSON.stringify(data.raw_alert, null, 2);
+    el("results").hidden = false;
+    el("status").textContent = "Analysis complete.";
+  } catch (error) {
+    el("status").textContent = `Analysis failed: ${error.message}`;
+  } finally {
+    el("analyze").disabled = false;
+  }
+});
+</script></body></html>

@@ -1,0 +1,2 @@
+﻿test_id,technique_id,test_name,platform,exit_code,agent_id,agent_connected,alert_result,notes
+AT-001,T1082,List OS Information,Ubuntu 22.04.5,0,002,true,not_observed_in_search,"Test completed successfully; no attributable T1082 alert was visible in the dashboard results inspected"

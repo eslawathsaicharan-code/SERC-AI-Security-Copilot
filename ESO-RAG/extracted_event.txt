@@ -1,0 +1,19 @@
+Extracted Problem:
+
+Description: Logon Failure - Unknown user or bad password
+
+Alert Level: 5
+
+Rule ID: 60122
+
+MITRE Tactic: Impact
+
+MITRE Technique: Account Access Removal (T1531)
+
+Compliance Concerns: PCI DSS 10.2.4, 10.2.5; HIPAA 164.312.b; TSC CC6.1, CC6.8, CC7.2, CC7.3; NIST 800-53 AU.14, AC.7; GDPR IV_35.7.d, IV_32.2; GPG13 7.1
+
+Agent: ProjectSchool-Windows (001)
+
+Timestamp: 2026-12-04T09:50:36.539Z
+
+Log Details: Logon Type: 2, Target Account: ManiTeja, Failure Reason: Unknown user name or bad password, Status: 0xc000006d, Sub-Status: 0xc000006a, Caller Process: C:\Windows\System32\svchost.exe, Source IP: 127.0.0.1

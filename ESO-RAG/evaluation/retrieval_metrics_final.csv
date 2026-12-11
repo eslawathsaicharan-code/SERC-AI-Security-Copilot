@@ -1,0 +1,16 @@
+﻿query_id,collection,candidate_count,grade0_count,grade1_count,grade2_count,nDCG@3_top5_pool_ideal,Precision@1_grade_ge_1,Precision@3_grade_ge_1,Strict_Precision@3_grade_2,Normalized_graded_Precision@3,Precision@5_grade_ge_1,Relevant_candidates_in_top5,Relevant_candidates_in_top3,Pooled_candidate_Recall@3,Grade_sum_top5_pool,Grade_sum_top3,Graded_pooled_gain_Recall@3
+Q1,general_knowledge,5,4,1,0,0.0,0,0.0,0.0,0.0,0.2,1,0,0.0,1,0,0.0
+Q1,nist_csf,5,2,3,0,0.703918,1,0.666667,0.0,0.333333,0.6,3,2,0.666667,3,2,0.666667
+Q1,mitre_attck,5,3,1,1,0.96394,1,0.666667,0.333333,0.5,0.4,2,2,1.0,3,3,1.0
+Q2,general_knowledge,5,5,0,0,,0,0.0,0.0,0.0,0.0,0,0,,0,0,
+Q2,nist_csf,5,4,1,0,0.5,0,0.333333,0.0,0.166667,0.2,1,1,1.0,1,1,1.0
+Q2,mitre_attck,5,2,1,2,1.0,1,1.0,0.666667,0.833333,0.6,3,3,1.0,5,5,1.0
+Q3,general_knowledge,5,4,0,1,0.0,0,0.0,0.0,0.0,0.2,1,0,0.0,2,0,0.0
+Q3,nist_csf,5,2,2,1,0.394809,1,0.666667,0.0,0.333333,0.6,3,2,0.666667,4,2,0.5
+Q3,mitre_attck,5,5,0,0,,0,0.0,0.0,0.0,0.0,0,0,,0,0,
+Q4,general_knowledge,5,4,1,0,1.0,1,0.333333,0.0,0.166667,0.2,1,1,1.0,1,1,1.0
+Q4,nist_csf,5,5,0,0,,0,0.0,0.0,0.0,0.0,0,0,,0,0,
+Q4,mitre_attck,5,3,1,1,0.826235,1,0.333333,0.333333,0.333333,0.4,2,1,0.5,3,2,0.666667
+Q5,general_knowledge,5,3,1,1,0.826235,1,0.333333,0.333333,0.333333,0.4,2,1,0.5,3,2,0.666667
+Q5,nist_csf,5,5,0,0,,0,0.0,0.0,0.0,0.0,0,0,,0,0,
+Q5,mitre_attck,5,2,2,1,1.0,1,1.0,0.333333,0.666667,0.6,3,3,1.0,4,4,1.0

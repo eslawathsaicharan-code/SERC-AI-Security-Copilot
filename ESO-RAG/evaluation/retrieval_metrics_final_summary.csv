@@ -1,0 +1,12 @@
+﻿metric,mean,applicable_query_collection_pairs,total_pairs,definition_limitation
+Mean pooled nDCG@3,0.655922,11,15,Top-5 candidate pool as the ideal ranking; exclude pairs with no grade >= 1
+Mean Precision@1 (grade >= 1),0.533333,15,15,Any grade >= 1
+Mean Precision@3 (grade >= 1),0.355556,15,15,Any grade >= 1
+Mean strict Precision@3 (grade = 2),0.133333,15,15,Directly relevant only
+Mean normalized graded Precision@3,0.244444,15,15,Sum of top-three grades / 6
+Mean Precision@5 (grade >= 1),0.293333,15,15,Any grade >= 1
+Mean pooled-candidate Recall@3,0.666667,11,15,Relevant top 3 / relevant top-5 pool; not full-collection recall
+Mean graded pooled-gain Recall@3,0.681818,11,15,Grade sum top 3 / grade sum top-5 pool
+Final grade 0 count,53,75,75,Grade distribution from current column P; project-owner confirmation pending
+Final grade 1 count,14,75,75,Grade distribution from current column P; project-owner confirmation pending
+Final grade 2 count,8,75,75,Grade distribution from current column P; project-owner confirmation pending

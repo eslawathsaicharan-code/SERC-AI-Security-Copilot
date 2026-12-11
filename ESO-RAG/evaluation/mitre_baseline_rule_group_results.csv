@@ -1,0 +1,7 @@
+﻿rule_id,rule_description,alert_count,actual_mitre_id,predicted_mitre_id,correct
+504,Wazuh agent disconnected.,1,T1562.001,T1562.001,true
+506,Wazuh agent stopped.,3,T1562.001,T1562.001,true
+5402,Successful sudo to ROOT executed.,11,T1548.003,T1548.003,true
+5403,First time user executed sudo.,1,T1548.003,T1548.003,true
+5501,PAM: Login session opened.,14,T1078,T1548.003,false
+60106,Windows Logon Success,14,T1078,T1548.003,false

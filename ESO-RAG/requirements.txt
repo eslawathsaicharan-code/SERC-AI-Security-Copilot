@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+groq
+qdrant-client
+sentence-transformers
+scikit-learn
+nltk
+pypdf
+requests
+urllib3
